@@ -3,6 +3,7 @@
 Leave this issue open until the release is done and close it with a comment to inform the other developers.
 * Test the examples and start in issue for non working examples.
 * Keep an eye on open issues that are set to your release but seem to be forgotten.
+* Make sure you have a pypi account or you know somebody who will upload the release for you.
 
 ### Day of release
 * Close "forgotten" issues with a recapitulatory comment or set them to a later release if they are still important.
@@ -11,14 +12,11 @@ Leave this issue open until the release is done and close it with a comment to i
 * Fix bugs if possible or remove merges/commits that causes the bugs from the release branch.
 * Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../../tree/dev/doc/whatsnew).
 * Check if the *latest* documentation looks right at [readthedocs](http://oemof-base.readthedocs.org). Start the compile process manually or it might take a time.
+* Change the version number of the [setup-file](../../blob/dev/setup.py).
 * If everything seems to work, merge the release branch into the master branch **and** the dev branch.
 * Remove the obsolete release branch.
 * Set a [release on github](../../releases). Select the **master** branch (default: dev)! A label is set automatically.
 * Use `git fetch` to see the label in your local master branch.
+* Register the version at pypi. Using the command `python setup.py register sdist upload`. Make sure you checked out the master branch.
 * Add a link in the [whatsnew.rst file](../../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
-
 * Write a post in the [wordpress blog](https://oemof.wordpress.com/).
-
-### Informations
-* 
-* Write a

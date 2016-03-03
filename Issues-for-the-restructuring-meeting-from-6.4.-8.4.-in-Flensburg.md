@@ -1,0 +1,17 @@
+#### Organisation
+* Release cycle of oemof and its sub-repositories
+* Write/push access to oemof and its sub-repositories repositories
+* Merging rules and PRs (see [comment of @gnn](../issues/90#issuecomment-190855187))
+* Adding AppVeyor ([example](https://ci.appveyor.com/project/wholmgren/pvlib-python-fv2to/build/1.0.69)) and Travis CI ([example](https://travis-ci.org/pvlib/pvlib-python/builds/108237964)) to check PRs
+
+#### Structure
+* Unique class names
+* Solph result_object: Dataframe only, indexed by base class objects?
+* Re-examinated the use of the EnergySystem and Simulation class. How do we use it? Do they work as expected? (see #70)
+* Roadmap to create tests
+
+#### Code conventions
+* Using single or double quotes ([see this answer and its comments in stackoverflow](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)).
+
+#### Documentation / Docstrings
+* Define a header template and replace all existing headers (e.g. authors, dates, ...)

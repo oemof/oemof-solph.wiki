@@ -1,3 +1,5 @@
+Please add everything you think is important. We will priories and remove topics at the begin of the meeting. 
+
 #### Organisation
 * Release cycle of oemof and its sub-repositories
 * Write/push access to oemof and its sub-repositories repositories

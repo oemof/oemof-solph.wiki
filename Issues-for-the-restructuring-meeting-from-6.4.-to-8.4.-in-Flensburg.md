@@ -2,6 +2,7 @@ Please add everything you think is important. We will priories and remove topics
 
 #### Organisation
 * Release cycle of oemof and its sub-repositories (see [@gnn at oemof.db](../../../oemof.db/issues/8))
+* Discuss the [[How-to-release]]-wiki and define some rules (so far there are only suggestions)
 * Write/push access to oemof and its sub-repositories repositories
 * Merging rules and PRs (see [comment of @gnn](../issues/90#issuecomment-190855187))
 * Adding AppVeyor ([example](https://ci.appveyor.com/project/wholmgren/pvlib-python-fv2to/build/1.0.69)) and Travis CI ([example](https://travis-ci.org/pvlib/pvlib-python/builds/108237964)) to check PRs

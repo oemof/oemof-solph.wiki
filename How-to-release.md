@@ -15,10 +15,10 @@ Leave this issue open until the release is done and close it with a comment to i
 * Change the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py).
 * If everything seems to work, merge the release branch into the master branch **and** the dev branch.
 * Remove the obsolete release branch.
-* Set a [release on github](../../releases). Select the **master** branch (default: dev)! A label is set automatically.
+* Set a [release on github](../releases). Select the **master** branch (default: dev)! A label is set automatically.
 * Use `git fetch` to see the label in your local master branch.
 * Register the version at pypi. Using the command `python setup.py register sdist upload`. Make sure you checked out the master branch. _(you will need a pypi account which is affiliated with the oemof group)_
 * Upload the new documentation at [pypi](https://pypi.python.org/pypi?:action=pkg_edit&name=oemof_base).
-* Add a link in the [whatsnew.rst file](../../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
+* Add a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
 * Write a post in the [wordpress blog](https://oemof.wordpress.com/).
 * Close the release issue with informations for the community and relax (e.g. [issue #29](../issues/29)).

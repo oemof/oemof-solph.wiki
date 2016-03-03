@@ -11,7 +11,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Run examples and tests
 * Fix bugs if possible or remove merges/commits that causes the bugs from the release branch.
 * Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../../tree/dev/doc/whatsnew).
-* Check if the *latest* documentation looks right at [readthedocs](http://oemof-base.readthedocs.org). Start the compile process manually or it might take a time.
+* Check if the *latest* documentation looks right at [readthedocs](http://oemof.readthedocs.org). Start the compile process manually or it might take a time.
 * Change the version number of the [setup-file](../../blob/dev/setup.py).
 * If everything seems to work, merge the release branch into the master branch **and** the dev branch.
 * Remove the obsolete release branch.

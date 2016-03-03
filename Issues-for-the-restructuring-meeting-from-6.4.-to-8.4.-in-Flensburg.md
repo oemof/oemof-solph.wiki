@@ -11,6 +11,7 @@ Please add everything you think is important. We will priories and remove topics
 * Solph result_object: Dataframe only, indexed by base class objects?
 * Re-examinated the use of the EnergySystem and Simulation class. How do we use it? Do they work as expected? (see #70)
 * Roadmap to create tests
+* Inherit a "Bus" produces a lot of additional but duplicate code (HeatBus)
 
 #### Code conventions
 * Using single or double quotes ([see this answer and its comments in stackoverflow](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)).

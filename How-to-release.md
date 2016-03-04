@@ -3,7 +3,7 @@
 Leave this issue open until the release is done and close it with a comment to inform the other developers.
 * Test the examples and start in issue for non working examples.
 * Keep an eye on open issues that are set to your release but seem to be forgotten.
-* Make sure you have a pypi account with the rights to update oemof_base or ask somebody to upload the release for you.
+* Make sure you have a pypi account with the rights to update [oemof](https://pypi.python.org/pypi/oemof) or ask somebody to upload the release for you.
 
 ### Day of release
 * Close "forgotten" issues with a recapitulatory comment or set them to a later release if they are still important.

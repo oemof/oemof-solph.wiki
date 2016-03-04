@@ -19,4 +19,5 @@ Please add everything you think is important. We will priories and remove topics
 
 #### Documentation / Docstrings
 * Define a header template and replace all existing headers (e.g. authors, dates, ...)
+* Documentation of the sub-repositories
 * Documentation at [pythonhosted.org](http://pythonhosted.org/oemof/)? There wasn't one for v0.0.3 but there is one for v0.0.4.

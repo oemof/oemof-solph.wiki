@@ -1,4 +1,4 @@
-Participants: Uwe, Caro
+Participants: Uwe, Caro, Simon
 
 * something
 * something else

@@ -8,3 +8,4 @@
 `/home/guido/home/git-repos/oemof/oemof/demandlib/energy_buildings.py:103: FutureWarning: how in .resample() is deprecated`
 `the new syntax is .resample(...)..apply(<func>)`
    `tmp_df = tmp_df.resample('H', how=how)`
+* remove the conn parameter

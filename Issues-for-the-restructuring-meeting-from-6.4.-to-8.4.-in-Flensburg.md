@@ -15,6 +15,11 @@ Please add everything you think is important. We will priories and remove topics
 * Inherit a "Bus" produces a lot of additional but duplicate code (HeatBus)
 * Class definitions that consider load flow calculations
 
+#### Outputlib
+* What is missing and what is obsolete?
+* What would be a suitable structure for different result types e. g. time series, economical params, technical params? See: https://github.com/oemof/oemof/issues/85
+* How can the solph-result-dict and dataframe go along with each other? Parallel structures oder a combined object?
+
 #### Code conventions
 * Using single or double quotes ([see this answer and its comments in stackoverflow](http://stackoverflow.com/questions/56011/single-quotes-vs-double-quotes-in-python)).
 

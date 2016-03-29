@@ -2,6 +2,7 @@ Please add everything you think is important. We will priories and remove topics
 
 #### Organisation
 * Release cycle of oemof and its sub-repositories (see [@gnn at oemof.db](../../../oemof.db/issues/8))
+* Do we need periodical web conferences again or how are we organising ourselves?
 * Discuss the [[How-to-release]]-wiki and define some rules (so far there are only suggestions)
 * Write/push access to oemof and its sub-repositories repositories
 * Merging rules and PRs (see [comment of @gnn](../issues/90#issuecomment-190855187))

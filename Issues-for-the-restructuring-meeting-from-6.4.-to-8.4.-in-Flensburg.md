@@ -20,6 +20,10 @@ Please add everything you think is important. We will priories and remove topics
 * How do we distinguish "real"/generic framework code and usefull but very specific code snippets that are 
 worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
 
+#### Inputlib?
+* Find a generic way to generate objects from different data sources
+* A look at ER-diagrams of different apps might help
+* Would pandas be suitable?
 
 #### Outputlib
 * What is missing and what is obsolete?
@@ -33,3 +37,7 @@ worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
 * Define a header template and replace all existing headers (e.g. authors, dates, ...)
 * Documentation of the sub-repositories
 * Documentation at [pythonhosted.org](http://pythonhosted.org/oemof/)? There wasn't one for v0.0.3 but there is one for v0.0.4.
+
+#### Marketing
+* Lately, other open source models e. g. OSeMOSYS and PsyPSA are advertising a lot via different channels e. g. the openmod mailing list
+* Should we also advertise more if we have new announcements, releases, etc.?

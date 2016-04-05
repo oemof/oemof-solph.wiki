@@ -8,7 +8,8 @@ Please add everything you think is important. We will priories and remove topics
 * Merging rules and PRs (see [comment of @gnn](../issues/90#issuecomment-190855187))
 * Adding AppVeyor ([example](https://ci.appveyor.com/project/wholmgren/pvlib-python-fv2to/build/1.0.69)) and Travis CI ([example](https://travis-ci.org/pvlib/pvlib-python/builds/108237964)) to check PRs
 * How do we decide about new features? Who decides? (That's for sure an interesting question for oep-project i guess...)
-* How do we validate models 
+* How do we validate models/apps? How can we make sure that the framework code produces correct models it its used in a correct manner (checking interactions etc.)? 
+
 #### Structure
 * Unique class names
 * Solph result_object: Dataframe only, indexed by base class objects?

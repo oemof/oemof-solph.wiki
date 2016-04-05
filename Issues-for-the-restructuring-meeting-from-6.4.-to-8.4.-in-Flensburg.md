@@ -15,6 +15,9 @@ Please add everything you think is important. We will priories and remove topics
 * Roadmap to create tests
 * Inherit a "Bus" produces a lot of additional but duplicate code (HeatBus)
 * Class definitions that consider load flow calculations
+* How do we distinguish "real"/generic framework code and usefull but very specific code snippets that are 
+worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
+* How do we decide about new features? Who decides? (That's for sure an interesting question for oep-project i guess...)
 
 #### Outputlib
 * What is missing and what is obsolete?

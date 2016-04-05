@@ -7,7 +7,8 @@ Please add everything you think is important. We will priories and remove topics
 * Write/push access to oemof and its sub-repositories repositories
 * Merging rules and PRs (see [comment of @gnn](../issues/90#issuecomment-190855187))
 * Adding AppVeyor ([example](https://ci.appveyor.com/project/wholmgren/pvlib-python-fv2to/build/1.0.69)) and Travis CI ([example](https://travis-ci.org/pvlib/pvlib-python/builds/108237964)) to check PRs
-
+* How do we decide about new features? Who decides? (That's for sure an interesting question for oep-project i guess...)
+* How do we validate models 
 #### Structure
 * Unique class names
 * Solph result_object: Dataframe only, indexed by base class objects?
@@ -17,7 +18,7 @@ Please add everything you think is important. We will priories and remove topics
 * Class definitions that consider load flow calculations
 * How do we distinguish "real"/generic framework code and usefull but very specific code snippets that are 
 worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
-* How do we decide about new features? Who decides? (That's for sure an interesting question for oep-project i guess...)
+
 
 #### Outputlib
 * What is missing and what is obsolete?

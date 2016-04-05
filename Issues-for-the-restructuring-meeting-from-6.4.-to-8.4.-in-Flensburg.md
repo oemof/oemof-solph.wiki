@@ -9,6 +9,7 @@ Please add everything you think is important. We will priories and remove topics
 * Adding AppVeyor ([example](https://ci.appveyor.com/project/wholmgren/pvlib-python-fv2to/build/1.0.69)) and Travis CI ([example](https://travis-ci.org/pvlib/pvlib-python/builds/108237964)) to check PRs
 * How do we decide about new features? Who decides? (That's for sure an interesting question for oep-project i guess...)
 * How do we validate models/apps? How can we make sure that the framework code produces correct models it its used in a correct manner (checking interactions etc.)? 
+* Do we want a clear development-roadmap and responsible core-devs at different institutions e. g. RLI, ZNES, OVGU?
 
 #### Structure
 * Unique class names

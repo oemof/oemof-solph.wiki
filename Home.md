@@ -7,3 +7,4 @@ Welcome to the oemof_base wiki!
 * [[Cleanup-demandlib organization]]
 * [[How to quote oemof]]
 * [[Minutes of Refactoring Meeting Apr 2016]]
+* [[oemof-cosmos]]

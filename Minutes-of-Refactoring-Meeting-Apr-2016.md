@@ -12,7 +12,7 @@
 - Fixed set of classes (class hirarchy cut-off at a certain level)
 - using the oemof developer rules
 - Special rules for new features
--- e.g. long developing cycle: meaning that the integration of new features takes longer because of possible effects on all oemof namespace packages
+  - e.g. long developing cycle: meaning that the integration of new features takes longer because of possible effects on all oemof namespace packages
 
 ### Namespace
 

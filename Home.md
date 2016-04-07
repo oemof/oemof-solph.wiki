@@ -6,3 +6,4 @@ Welcome to the oemof_base wiki!
 * [[Issues for the 4th oemof developer days]]
 * [[Cleanup-demandlib organization]]
 * [[How to quote oemof]]
+* [[Minutes of Refactoring Meeting Apr 2016]]

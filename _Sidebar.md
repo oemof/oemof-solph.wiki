@@ -1,3 +1,4 @@
+[[Home]]  
 **Guides**  
 [[Rules for decision making]]  
 [[How to release]]  

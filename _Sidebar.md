@@ -4,7 +4,7 @@
 [[How to quote oemof]]  
 **Misc**  
 [[Cleanup-demandlib organization]]  
-Documentation of Meetings  
+**Documentation of Meetings**  
 [[Minutes of Refactoring Meeting Apr 2016]]  
 **Next Meetings**  
 [[Issues for the 4th oemof developer days]]  

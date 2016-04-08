@@ -1,4 +1,4 @@
-Guides  
+**Guides**  
 [[Rules for decision making]]  
 [[How to release]]  
 [[How to quote oemof]]  

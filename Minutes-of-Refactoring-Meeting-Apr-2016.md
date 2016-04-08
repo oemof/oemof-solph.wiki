@@ -53,3 +53,8 @@
 - NOT!: optimize-method / simulate-method etc. 
 - NOT!: Simulation object / parameters
 - Subclassing ES in oemof-namespace packages (oemof.solph, oemof.powerflow)
+
+
+## Other decisions
+
+- Move RLI-related application to RLI-group repository

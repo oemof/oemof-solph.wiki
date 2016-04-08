@@ -1,4 +1,4 @@
-###  oemof and its layers picture 
+##  oemof and its layers
 
 (source see [at gist](https://gist.github.com/cswh/33824e20b3f1b2142c18ef764b580c70))
 
@@ -40,3 +40,16 @@
 
 - reasonably mature
 - sustainable development
+
+## EnergySystem-Class
+
+- container for entities 
+- Graph algorithms as methods ("is connected?") 
+- Grouping functionalities 
+- ES as output of preprocessing 
+- ES as input of postprocessing 
+- Time  (e.g. pandas timeindex) 
+- Space (geo - information that is not hold be entities) 
+- NOT!: optimize-method / simulate-method etc. 
+- NOT!: Simulation object / parameters
+- Subclassing ES in oemof-namespace packages (oemof.solph, oemof.powerflow)

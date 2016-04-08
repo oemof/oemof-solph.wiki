@@ -1,8 +1,8 @@
 Guides
+
 [[Rules for decision making]]
 [[How to release]]
 [[How to quote oemof]]
-
 Misc
 [[Cleanup-demandlib organization]]
 

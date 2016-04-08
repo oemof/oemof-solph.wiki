@@ -62,7 +62,7 @@
 ## oemof.solph - refactoring
 
 - Unique attributes (create table with names and description for discussion)
-- Time-interval / Time-horizon dependency of attributes (e.g. capex, opex_fix etc.)
+- How to deal with time-interval / time-horizon dependency of attributes (e.g. capex, opex_fix etc.)
 - Remove default slack und excess variables from buses 
 - Add time increment independecy in solph 
 - Decided: solph will use "understand" datetime-index   

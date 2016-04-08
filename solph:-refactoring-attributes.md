@@ -2,8 +2,8 @@
 
 | current name | new name  | unit (example) | class name (highest) | per time interval | per time horizon | data type | delete | comment | interdependencies with other attributes  |
 |---|---|---|---|---|---|---|---|---|---|
-| uid | uid |  | Entity |  |   |   |   |   |   |
-| inputs  |  inputs |  Entity |   |   |   |   |   |   |   |
-| outputs  |  outputs |  Entity |   |   |   |   |   |   |   |
-| geo_data | ? |  Entity |   |   |   |   |   |   |   |
-| regions | ? |  Entity |   |   |   |   | yes? |   |   |
+| uid | uid |  |  | Entity |   |   |   |   |   |
+| inputs  |  inputs |   | Entity  |   |   |   |   |   |   |
+| outputs  |  outputs |   | Entity  |   |   |   |   |   |   |
+| geo_data | ? |   |  Entity |   |   |   |   |   |   |
+| regions | ? |   |  Entity |   |   |   | yes? |   |   |

@@ -1,6 +1,6 @@
 Monday 2016-05-09 until Wednesday 2016-05-11 in Flensburg
 
-Participants: Uwe, Caro, Simon, Clemens, Cord, Martin S., Günni
+Participants: Uwe, Caro, Simon, Clemens, Cord, Martin S., Günni, Guido
 
 Please add everything you think is important. We will prioritize and remove topics at the begin of the meeting. 
 

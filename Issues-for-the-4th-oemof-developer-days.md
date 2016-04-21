@@ -1,4 +1,4 @@
-Monday 2016-05-09 until Wednesday 2016-05-11 in Flensburg
+From Monday, 2016-05-09, 13:30, until Wednesday, 2016-05-11, 15:30, in Flensburg
 
 Participants: Uwe, Caro, Simon, Clemens, Cord, Martin S., Günni, Guido
 

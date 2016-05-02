@@ -26,7 +26,7 @@ Leave this issue open until the release is done and close it with a comment to i
 
 ### Documentation on pythonhosted.org
 
-The documentation on pythonhosted.org should only provide a small description and a link to the documentation on readthedocs which is always up-to-date. To update the documentation on pythonhosted.org, go to the lastest release e.g. https://pypi.python.org/pypi/oemof/0.0.6 an click on "releases" in the package admin interface (user rights required). Save the HTML-Code below in your text editor as index.html to your local file system. Now zip the file and upload it to pythonhosted.org as explained in the interface under "releases".
+The documentation on pythonhosted.org should only provide a small description and a link to the documentation on readthedocs which is always up-to-date. To update the documentation on pythonhosted.org, go to the lastest release e.g. https://pypi.python.org/pypi/oemof/0.0.6 an click on "releases" in the package admin interface (user rights required). Save the HTML-Code below or a modified version in your text editor as index.html to your local file system. Now zip the file and upload it to pythonhosted.org as explained in the interface under "releases".
 
     <html>
     <head><title>Open Energy System Modeling Framework (oemof)</title></head>

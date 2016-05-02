@@ -21,6 +21,7 @@ Please add everything you think is important. We will prioritize and remove topi
 * Inherit a "Bus" produces a lot of additional but duplicate code (HeatBus)
 * How do we distinguish "real"/generic framework code and usefull but very specific code snippets that are 
 worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
+* Proposal: Remove Simulation object for EnergSystem class in core.  
 
 #### Inputlib?
 * Find a generic way to generate objects from different data sources

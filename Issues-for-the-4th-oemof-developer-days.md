@@ -34,6 +34,11 @@ worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
 * What would be a suitable structure for different result types e. g. time series, economical params, technical params? See: https://github.com/oemof/oemof/issues/85
 * How can the solph-result-dict and dataframe go along with each other? Parallel structures oder a combined object?
 
+#### oemof.powerflow
+* Definition of class structure
+* How do [oemof.powerflow](https://github.com/openego/oemof.powerflow) classes are/could be linked/inherited to/from oemof-core classes?
+* Align [dingo](https://github.com/openego/dingo) class definition with oemof.powerflow class definition
+
 #### Documentation / Docstrings
 * Documentation of the sub-repositories
 

@@ -22,6 +22,7 @@ Please add everything you think is important. We will prioritize and remove topi
 * How do we distinguish "real"/generic framework code and usefull but very specific code snippets that are 
 worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
 * Proposal: Remove Simulation object for EnergSystem class in core.  
+* uid general concept in new oemof structure (is it a solph specific thing) , allowed types for uids (str, tuple, etc.) ?
 
 #### Inputlib?
 * Find a generic way to generate objects from different data sources

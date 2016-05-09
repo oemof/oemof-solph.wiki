@@ -41,3 +41,7 @@ Kleingruppe
 
 ##### release cycle
 ##### Pro/Kontra-Diskussion eigene repos für namespace libraries
+Eigenes Repository
+* Dokumentation könnte zerfasern (z.B. keine automatischen Links zur Elternklasse)
+* Rechte sind einfacher zuzuordnen
+* Issues können einfacher sortiert werden (Abhilfe: Tags und/oder Keyword im Titel: "solph: Optimisation does not work")

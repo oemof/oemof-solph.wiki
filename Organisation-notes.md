@@ -16,21 +16,18 @@
 Kleingruppe
 
 
-##### How-to-release
-
-### Documentation
+2. How-to-release
 
 ### Decision making
-
-
 
 ##### write/push access --> which can be translated to: "Who belongs to which team and who decides who belongs?"
 * je library ein Team + oemof (Orga) + oemof-namespace
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern
 
-
 ##### web conference 
+
+### Documentation
 
 ### Additional stuff
 

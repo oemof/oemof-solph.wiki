@@ -2,7 +2,7 @@
 
 Core classes and their attributes have a representation in an mathematical energy system graph:
 
-* Node (former Entity): label (formely uid), inputs, outputs, registry, flow_object (*bounds) 
+* Node (former Entity): label (formely uid), inputs, outputs, registry, flow (object with optional bounds) 
     * Bus: type (or grouping by label?)
     * Component
         * Sink (multiple inputs, no output):

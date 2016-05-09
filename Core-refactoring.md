@@ -15,7 +15,7 @@ A storage can be defined by two transformers and one bus and does not have a rep
 
 Special transformers such as CHP (one input, two outputs) can be modelled using the core Transformer class since multiple inputs/outputs are possible.
 
-Costs are not included in the core classes and will be implemented on a lower level e.g. in solph classes. 
+Costs are not included and will be implemented on a lower level e.g. in inheriting solph classes. 
 
 # solph classes
 

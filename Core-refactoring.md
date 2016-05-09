@@ -2,12 +2,12 @@
 
 Core classes and their attributes have a representation in an mathematical energy system graph:
 
-* Node (former Entity): uid, inputs, outputs, flow (*bounds) 
-    * Bus
+* Node (former Entity): label (formely uid), inputs, outputs, registry, flow_object (*bounds) 
+    * Bus: type (or grouping by label?)
     * Component
-        * Sink
-        * Source
-        * Transformer
+        * Sink (multiple inputs, no output):
+        * Source (multiple outputs, no input):
+        * Transformer (multiple outputs, multiple inputs)
 
 Geoinformation gets factored out into it's own class which should be used as a mixin:
 

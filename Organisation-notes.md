@@ -25,8 +25,12 @@ Kleingruppe
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern
 
-##### web conference
-* separately for sub repositories
+##### Real life meetings, web conferences
+* Vorschlag:
+  * halbjährliches Real life meeting + halbjährliche Webkonferenz (zeitlich versetzt)
+  * Teams können eigene Webkonferenzen machen und sprechen sich hierzu separat ab
+  * Themenbezogene Webkonferenzen nach Absprache
+  * Evtl. Themenschwerpunkte beim Realtreffen mit partieller Teilnahme
 
 ## Documentation
 

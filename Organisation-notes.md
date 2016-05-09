@@ -14,10 +14,10 @@
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern
 
-##### Pull requests: Änderungen / new features / bug fixes
+##### Pull requests: Änderungen/new features/bug fixes
 * tiefgreifende Änderungen (!), Schnittstellen --> 15 Arbeitstage, dann Konsens (inkl. stiller Konsens)
 * wenn nur ein feature hinzugefügt wird --> 10 Arbeitstage, dann Konsens (ink. stiller Konsens)
-* großer bug fix --> 4-Augen-Prinzip (mit PR)
+* großer/umfangreicher bug fix --> 4-Augen-Prinzip (mit PR)
 * kleiner bug fix --> kann allein entschieden werden (ohne PR)
 
 ##### web conference 

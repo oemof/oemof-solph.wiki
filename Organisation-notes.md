@@ -26,6 +26,7 @@ Kleingruppe
 * Konsensentscheidung bei neuen Mitgliedern
 
 ##### web conference
+* separately for sub repositories
 
 ## Documentation
 

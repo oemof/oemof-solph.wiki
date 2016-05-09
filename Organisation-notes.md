@@ -17,6 +17,8 @@ Kleingruppe
 
 
 ### How-to-release
+* wird zur rule
+* Uwe schaut nochmal drüber
 
 ## Decision making
 

@@ -2,13 +2,21 @@
 
 Core classes and their attributes have a representation in an mathematical energy system graph:
 
-* Node (former Entity): uid, flow (*bounds), inputs, outputs 
+* Node (former Entity): uid, inputs, outputs, flow (*bounds) 
     * Bus
     * Component
         * Sink
         * Source
         * Transformer
 
+Geoinformation gets factored out into it's own class which should be used as a mixin:
+
+  ```
+  class Locatable(Node, Geoinformation): pass
+  ```
+
+All buses are balanced. If the need for unbalanced buses (e.g. resource buses) comes up it can be solved in the specific package e.g. solph by providing a subclass that holds the required attributes.
+ 
 # Cookbook for stuff not mentioned above
 
 Some things can be modelled using the above concepts so they are not inherent parts of the core classes.

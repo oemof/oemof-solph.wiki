@@ -9,7 +9,7 @@
 
 
 
-##### write/push access --> which can be translated to: "Who belongs to which team and who decides?"
+##### write/push access --> which can be translated to: "Who belongs to which team and who decides who belongs?"
 * je library ein Team + oemof (Orga) + oemof-namespace
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern

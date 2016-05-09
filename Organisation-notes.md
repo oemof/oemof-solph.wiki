@@ -6,9 +6,10 @@
 * Merge-Recht nur für Team-Mitglieder
 * Wenn PR erstellt wird beginnt ein Zeitlimit
   * tiefgreifende Änderungen (!), Schnittstellen --> 15 Arbeitstage, dann Konsens (inkl. stiller Konsens) = Merge-Recht
-  * wenn nur ein feature hinzugefügt wird --> 10 Arbeitstage, dann Konsens (inkl. stiller Konsens)
+  * wenn nur ein feature hinzugefügt wird --> 10 Arbeitstage, dann Konsens (inkl. stiller Konsens) = Merge-Recht
   * großer/umfangreicher bug fix --> 4-Augen-Prinzip (mit PR)
   * kleiner bug fix --> kann allein entschieden werden (ohne PR)
+  * typos --> direkt in dev-branch (fast forward)
 
 ##### Tests
 

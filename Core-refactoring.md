@@ -1,6 +1,4 @@
-Core classes and their attributes have a representation in an mathematical energy system graph. 
-
-Core classes are:
+Core classes and their attributes have a representation in an mathematical energy system graph:
 
 * Node (former Entity)
     * Bus

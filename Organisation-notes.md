@@ -1,6 +1,21 @@
 ### Developer rules
 
-##### merging rules (PR, AppVeyor/Travis CI, tests)
+1. Merging rules
+
+##### Pull requests: Änderungen/new features/bug fixes
+* Merge-Recht nur für Team-Mitglieder
+* Wenn PR erstellt wird beginnt ein Zeitlimit
+  * tiefgreifende Änderungen (!), Schnittstellen --> 15 Arbeitstage, dann Konsens (inkl. stiller Konsens) = Merge-Recht
+  * wenn nur ein feature hinzugefügt wird --> 10 Arbeitstage, dann Konsens (inkl. stiller Konsens)
+  * großer/umfangreicher bug fix --> 4-Augen-Prinzip (mit PR)
+  * kleiner bug fix --> kann allein entschieden werden (ohne PR)
+
+##### Tests
+
+##### AppVeyor/Travis CI
+Kleingruppe
+
+
 ##### How-to-release
 
 ### Documentation
@@ -14,11 +29,6 @@
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern
 
-##### Pull requests: Änderungen/new features/bug fixes
-* tiefgreifende Änderungen (!), Schnittstellen --> 15 Arbeitstage, dann Konsens (inkl. stiller Konsens)
-* wenn nur ein feature hinzugefügt wird --> 10 Arbeitstage, dann Konsens (ink. stiller Konsens)
-* großer/umfangreicher bug fix --> 4-Augen-Prinzip (mit PR)
-* kleiner bug fix --> kann allein entschieden werden (ohne PR)
 
 ##### web conference 
 

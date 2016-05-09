@@ -1,6 +1,6 @@
-### Developer rules
+## Developer rules
 
-1. Merging rules
+### Merging rules
 
 ##### Pull requests: Änderungen/new features/bug fixes
 * Merge-Recht nur für Team-Mitglieder
@@ -16,20 +16,20 @@
 Kleingruppe
 
 
-2. How-to-release
+### How-to-release
 
-### Decision making
+## Decision making
 
 ##### write/push access --> which can be translated to: "Who belongs to which team and who decides who belongs?"
 * je library ein Team + oemof (Orga) + oemof-namespace
 * heute Zuteilung zu Teams
 * Konsensentscheidung bei neuen Mitgliedern
 
-##### web conference 
+##### web conference
 
-### Documentation
+## Documentation
 
-### Additional stuff
+## Additional stuff
 
 ##### release cycle
 ##### Pro/Kontra-Diskussion eigene repos für namespace libraries

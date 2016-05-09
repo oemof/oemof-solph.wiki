@@ -11,5 +11,7 @@ Welcome to the oemof wiki!
 **Documentation of Meetings**  
 [[Minutes of Refactoring Meeting Apr 2016]]  
 **Next Meetings**  
-[[Issues for the 4th oemof developer days]]  
- * [[dsf]]
+[[Issues for the 4th oemof developer days]]
+
+ * [[Organisation-notes]]
+ * [[Core-refactoring]]

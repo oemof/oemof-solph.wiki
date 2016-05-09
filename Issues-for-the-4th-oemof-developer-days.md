@@ -38,6 +38,9 @@ worth sharing (e.g. bdew-heatprofile implementation in demandlib)?
 * Definition of class structure
 * How do [oemof.powerflow](https://github.com/openego/oemof.powerflow) classes are/could be linked/inherited to/from oemof-core classes?
 * Align [dingo](https://github.com/openego/dingo) class definition with oemof.powerflow class definition
+* Integration of standard grid planning file formats (e.g. [CIM](https://en.wikipedia.org/wiki/Common_Information_Model_%28electricity%29)) for import and export of grids (required in dingo)
+* Which aspects of grid planning resp. tools have to be respected for further design of oemof/oemof.powerflow (dingo and beyond)?
+* Updates in oemof -> effects on dependent packages
 
 #### Documentation / Docstrings
 * Documentation of the sub-repositories

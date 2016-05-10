@@ -33,6 +33,9 @@ Integration Tools
 * App Veyor
 * Coveralls
 * Review Ninja
+ * Approving mechanism for PR
+ * Review team can be specified
+ * Required ninja stars can be specified
 
 
 

@@ -17,3 +17,4 @@ Welcome to the oemof wiki!
  * [[Core-refactoring]]
  * [[Testing]]
  * [[Solph-notes]]
+ * [[Solph-revision---clean-up]]

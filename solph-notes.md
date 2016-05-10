@@ -10,7 +10,7 @@ Leistung und Energie --> ein- und ausgehende Ströme --> obere und untere Grenze
 Leistung: ub_out, lb_out, ub_in, lb_in (ub: upper bound, lb: lower bound)
 Energie: sum_out_max, sum_out_min, sum_in_max, sum_in_min
 
-Attribute für Belastung
+Attribute für Belastung (auch time array)
 
 per energy:
 belast_var_in
@@ -27,3 +27,7 @@ Attribute für Invest
 
 invest=False (default)
 wenn invest=True --> add_out_limit
+
+alles normiert?
+
+Naming

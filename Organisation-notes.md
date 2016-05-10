@@ -17,9 +17,8 @@
   * typos --> direkt in dev-branch (fast forward)
 
 ##### Tests
-
-##### AppVeyor/Travis CI
-Kleingruppe
+* Ordner tests --> muss durchlaufen?
+* AppVeyor/Travis CI
 
 
 ### How-to-release

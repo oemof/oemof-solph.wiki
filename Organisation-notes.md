@@ -2,12 +2,15 @@
 
 ### Merging rules
 
+**_Team-Beschreibung irgendwo rein?_**
+
 ##### Pull request --> in Developer Rules und readme
-* kurze Anleitung: wie mache ich eine PR?
-* How to contribute: PR
+* kurze Anleitung: wie mache ich eine PR? **_--> bitte ergänzen!_**
+* How to contribute: PR **_erledigt_**
 * in dem Zuge auch clone-Adresse berichtigen (in readme)
 
 ##### Pull requests: Änderungen/new features/bug fixes
+**_erledigt_**
 * Merge-Recht nur für Team-Mitglieder
 * Wenn PR erstellt wird beginnt ein Zeitlimit
   * tiefgreifende Änderungen (!), Schnittstellen --> 15 Arbeitstage, dann Konsens (inkl. stiller Konsens) = Merge-Recht
@@ -16,7 +19,7 @@
   * kleiner bug fix --> kann allein entschieden werden (ohne PR)
   * typos --> direkt in dev-branch (fast forward)
 
-##### Tests
+##### Tests **_--> bitte ergänzen!_** ganz unten in den developer notes ist schon was zu Tests
 * Ordner tests --> muss durchlaufen?
 * AppVeyor/Travis CI
 

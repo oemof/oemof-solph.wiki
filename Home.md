@@ -15,3 +15,4 @@ Welcome to the oemof wiki!
 
  * [[Organisation-notes]]
  * [[Core-refactoring]]
+ * [[Testing]]

@@ -1,22 +1,30 @@
 Differentiate two types tests: unit tests and integration tests.
 
 **Unit tests**
+* Testen kleinst mögliche Einheiten innerhalb von oemof, z.B. Klassen und deren Schnittstellen
 * laufen sehr schnell durch
 * können vom Entwickler häufig angestoßen werden
+
+**Doc tests**
+* Beispiele in Docstrings erfüllen zwei Zwecke
+ * Dem Nutzer (Entwickler) ein Beispiel zu geben
+ * Werden bei Verwendung der option `--with-doctest` ausgeführt und mit dem Ergebnis was hinter >>> steht verglichen
 
 **Integration tests**
 * Wenden exemplarisch Funktionalitäten von _oemof_ an (z.b. _oemof.solph_)
 * Test den Zusammenhang der Komponenteninteraktion
- * Testet die generelle Lauffähigkeit eine Beispielapplilkation
+ * Testet die generelle Lauffähigkeit eine Beispielapplikation
  * Durch den automatischen Vergleich mit zuvor erzeugten Ergebnissen der Beispielanwendung wird sichergestellt, dass die inhaltliche Korrektheit gegeben ist
-
-Why do we need integration tests?
 * Stellt sicher, dass alle Bereiche , die nicht durch unit tests abgedeckt sind, getestet werden
-* Wenn sich Klassen ändern (Attribute oder Methoden), stellen _example tests_ sicher, dass die Funktionalität dennoch gewahrt wird
+* Prüft den Programmteil hinsichtlich unterschiedlicher Interpretation übergebener Daten
+
 
 ### Offene Fragen
 
 1. Abgrenzung von Integrationstest zu Systemtest?
+2. Welche sinnvollen unit tests sollte es in oemof geben?
+3. Sollen tests obligatorisch werden?
+4. Was bedeutet @classmethod?
 
 
 

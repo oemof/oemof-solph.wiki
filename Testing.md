@@ -8,7 +8,7 @@ Differentiate two types tests: unit tests and integration tests.
 **Doc tests**
 * Beispiele in Docstrings erfüllen zwei Zwecke
  * Dem Nutzer (Entwickler) ein Beispiel zu geben
- * Werden bei Verwendung der option `--with-doctest` ausgeführt und mit dem Ergebnis was hinter >>> steht verglichen
+ * Werden bei Verwendung der option `--with-doctest` ausgeführt und mit dem Ergebnis was hinter `>>>` steht verglichen
 
 **Integration tests**
 * Wenden exemplarisch Funktionalitäten von _oemof_ an (z.b. _oemof.solph_)

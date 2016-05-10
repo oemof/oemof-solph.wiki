@@ -2,9 +2,10 @@
 
 ### Merging rules
 
-##### Pull request --> in Developer Rules und Startseite
+##### Pull request --> in Developer Rules und readme
 * kurze Anleitung: wie mache ich eine PR?
 * How to contribute: PR
+* in dem Zuge auch clone-Adresse berichtigen (in readme)
 
 ##### Pull requests: Änderungen/new features/bug fixes
 * Merge-Recht nur für Team-Mitglieder

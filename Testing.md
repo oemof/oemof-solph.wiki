@@ -26,5 +26,11 @@ Differentiate two types tests: unit tests and integration tests.
 3. Sollen tests obligatorisch werden?
 4. Was bedeutet @classmethod?
 
+Integration Tools
+* Travis CI
+* App Veyor
+* Coveralls
+* Review Ninja
+
 
 

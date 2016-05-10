@@ -30,6 +30,7 @@ Integration Tools
 * Travis CI
  * Führt automatisch alle definierten Tests durch, z.B. nosetests
  * Testet bei jedem push und/oder PR. PR bedeutet, dass merge zu Abzweigungsbranch getestet wird
+ * [siehe hier](https://travis-ci.org/oemof/oemof/pull_requests)
 * App Veyor
  * suited for Windows dependencies?
 * Coveralls

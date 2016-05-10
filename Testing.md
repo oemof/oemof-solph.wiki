@@ -31,7 +31,10 @@ Integration Tools
  * Führt automatisch alle definierten Tests durch, z.B. nosetests
  * Testet bei jedem push und/oder PR. PR bedeutet, dass merge zu Abzweigungsbranch getestet wird
 * App Veyor
+ * suited for Windows dependencies?
 * Coveralls
+ * Shows uncovered lines of code where bugs might by hiding
+ * Wird bei PR angezeigt
 * Review Ninja
  * Approving mechanism for PR
  * Review team can be specified

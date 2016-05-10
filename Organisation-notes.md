@@ -2,6 +2,10 @@
 
 ### Merging rules
 
+##### Pull request --> in Developer Rules und Startseite
+* kurze Anleitung: wie mache ich eine PR?
+* How to contribute: PR
+
 ##### Pull requests: Änderungen/new features/bug fixes
 * Merge-Recht nur für Team-Mitglieder
 * Wenn PR erstellt wird beginnt ein Zeitlimit

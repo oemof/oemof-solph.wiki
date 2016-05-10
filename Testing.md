@@ -28,6 +28,8 @@ Differentiate two types tests: unit tests and integration tests.
 
 Integration Tools
 * Travis CI
+ * Führt automatisch alle definierten Tests durch, z.B. nosetests
+ * Testet bei jedem push und/oder PR. PR bedeutet, dass merge zu Abzweigungsbranch getestet wird
 * App Veyor
 * Coveralls
 * Review Ninja

@@ -1,13 +1,13 @@
-What is a team?
-^^^^^^^^^^^^^^^^
+### What is a team?
+
 
 ....
 
 Only team members have the right to merge pull requests into the current dev branch.
 
 
-How to review and merging rules
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to review and merging rules
+
 We have the following workflow for revising and merging pull requests.
 
 After creating a pull request time is running as follows:

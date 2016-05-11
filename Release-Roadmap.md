@@ -1,5 +1,5 @@
 **Roadmap für Version 0.1.0**
-* Welche Libs sind betroffen und was soll gemacht werden?
+* Welche Libs sind betroffen und was soll gemacht werden? (Libs in Klammern sind nicht so relevant für den release)
  * feedinlib - PowerPlants class soll raus, Output API
  * demandlib - Grundstruktur festlegen, I/O API festzurren
  * oemof.solph - Anpassung an neue Core Klassen

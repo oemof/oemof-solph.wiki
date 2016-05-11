@@ -4,7 +4,7 @@ https://ethercalc.org/na9i1duoiqho
 
 # Proposals from developer days
 
-BUS (core)
+**BUS (core)**
 
 Everything up-to-date in new core
 

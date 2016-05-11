@@ -9,4 +9,7 @@
 * Was bedeutet 0.1.0?
  * Wir richten uns grob nach dem Semantic Versioning. D.h. wenn wir 0.1.0 releasen, ist das eine Version, mit der wir wirklich zufrieden sin.
 * Zeitplan
- * Es sollte vorher noch 0.0.9 geben
+ * Es sollte vorher noch 0.0.9 (0.0.10...) geben, die schon neue Dinge enthalten wird, die problemlos neben den alten existieren können. Es wird aber keine monatlichen releases mehr geben, sondern nur nach Bedarf, bspw. wenn das Core refactoring fertig ist. Es gibt damit keine release milestones mehr, sondern feature milestones.
+* Umgang mit Verstößen gegen den Zeitplan
+ * Wenn Zeitplan nicht eingehalten werden kann, muss ein neuer Terminvorschlag gemacht werden und evtl. ein neuer Verantwortlicher gefunden werden.
+ * Keine Tickets ohne Deadline.

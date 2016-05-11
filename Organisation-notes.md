@@ -5,10 +5,6 @@
 * PR schon in readme erwähnen --> How to contribute
 * in dem Zuge auch clone-Adresse berichtigen (in readme); könnte an der Firewall liegen
 
-##### Tests **_--> bitte ergänzen! + beachten: ganz unten in den developer notes ist schon was zu Tests_** 
-* Ordner tests --> muss durchlaufen?
-* AppVeyor/Travis CI
-
 
 ### Ergänzungen im Wiki sind noch nötig
 

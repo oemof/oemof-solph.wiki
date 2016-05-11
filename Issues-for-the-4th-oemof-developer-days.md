@@ -51,5 +51,5 @@ worth sharing (e.g. bdew-heatprofile implementation in demandlib)?**
 
 
 #### Marketing
-* Lately, other open source models e. g. OSeMOSYS and PsyPSA are advertising a lot via different channels e. g. the openmod mailing list
-* Should we also advertise more if we have new announcements, releases, etc.?
+* **Lately, other open source models e. g. OSeMOSYS and PsyPSA are advertising a lot via different channels e. g. the openmod mailing list**
+* **Should we also advertise more if we have new announcements, releases, etc.?**

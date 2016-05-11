@@ -1,6 +1,8 @@
-![](https://gist.githubusercontent.com/ckaldemeyer/0115fa275a692f7fb916496793130f9d/raw/7e031ff90d0082f26d8cdd4fa8720faaa06e10bf/classes.svg)
+# Old table
 
 https://ethercalc.org/na9i1duoiqho
+
+# Proposals from developer days
 
 BUS (core)
 

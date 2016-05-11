@@ -1,6 +1,11 @@
 ### What is a team?
 
+**_--> translate!_**
 
+write/push access which means "Who belongs to which team and who decides who belongs?"
+* je library ein Team + oemof (Orga) + oemof-namespace
+* Zuteilung zu Teams
+* Konsensentscheidung bei neuen Mitgliedern
 ....
 
 Only team members have the right to merge pull requests into the current dev branch.
@@ -17,3 +22,19 @@ After creating a pull request time is running as follows:
 * Large substantial bug fix: four-eyes-principle (pull request needed)
 * Small bug fix: decision by oneself (pull request not needed)
 * Typos: fix directly in dev branch (fast forward allowed)
+
+### How to release
+
+...
+
+release cycle ??
+
+
+### Agreements on real life meetings and web conferences
+
+**_--> translate!_**
+
+* halbjährliches Real life meeting + halbjährliche Webkonferenz (zeitlich versetzt)
+* Teams können eigene Webkonferenzen machen und sprechen sich hierzu separat ab
+* Themenbezogene Webkonferenzen nach Absprache
+* Evtl. Themenschwerpunkte beim Realtreffen mit partieller Teilnahme

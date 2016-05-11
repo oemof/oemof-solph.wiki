@@ -8,21 +8,20 @@ https://ethercalc.org/na9i1duoiqho
 
 Everything up-to-date in new core
 
-HEATBUS (solph)
+**HEATBUS (solph)**
 
 re_temperature: speaking name?
 temperature: speaking name?
 
-
-COMPONENT (solph)
+**COMPONENT (solph)**
 
 maximum_nominal_value
 
-TRANSFORMER (solph)
+**TRANSFORMER (solph)**
 
 conversion_factor (efficiency is domain specific)
 
-STORAGE (solph)
+**STORAGE (solph)**
 
 Speicher hat 3 Entscheidungsvariablen
 
@@ -36,9 +35,9 @@ nominal_output_capacity_ratio
 input_conversion_factor
 output_conversion_factor
 
-CHP
+**CHP**
 
-VARIABLEEFFICIENCYCHP
+**VARIABLEEFFICIENCYCHP**
 
 coeff
 eta_total
@@ -46,8 +45,7 @@ in_max : list
 in_min : list
 optimization_options : dict
 
-
-SIMPLEEXTRACTIONCHP
+**SIMPLEEXTRACTIONCHP**
 
 beta
 eta_el_cond

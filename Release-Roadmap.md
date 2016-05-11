@@ -13,3 +13,11 @@
 * Umgang mit Verstößen gegen den Zeitplan
  * Wenn Zeitplan nicht eingehalten werden kann, muss ein neuer Terminvorschlag gemacht werden und evtl. ein neuer Verantwortlicher gefunden werden.
  * Keine Tickets ohne Deadline.
+ * Kommunikation ist essenziell!! Besonders wenn deadlines nicht eingehalten werden können.
+* Milestones
+ * Bestehende:
+   * Milestone 0.1.0
+    * 4th oemof developer meeting
+    * core -> solph: renamed to 0.0.9 (Ende des Monats fertig und zwischendurch commits hochschieben)
+ * Neue
+   * 0.1.1 - für Issues die nicht in 0.1.0 Platz finden

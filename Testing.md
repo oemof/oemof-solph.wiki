@@ -1,4 +1,4 @@
-Differentiate two types tests: unit tests and integration tests.
+### Types of tests
 
 **Unit tests**
 * Testen kleinst mögliche Einheiten innerhalb von oemof, z.B. Klassen und deren Schnittstellen
@@ -18,15 +18,12 @@ Differentiate two types tests: unit tests and integration tests.
 * Stellt sicher, dass alle Bereiche , die nicht durch unit tests abgedeckt sind, getestet werden
 * Prüft den Programmteil hinsichtlich unterschiedlicher Interpretation übergebener Daten
 
+**Validation tests**
+* See [issue #52](https://github.com/oemof/oemof/issues/52)
 
-### Offene Fragen
 
-1. Abgrenzung von Integrationstest zu Systemtest?
-2. Welche sinnvollen unit tests sollte es in oemof geben?
-3. Sollen tests obligatorisch werden?
-4. Was bedeutet @classmethod?
-
-Integration Tools
+### Integration Tools
+Can be used for different purposes: project management, continuous integration, code coverage, bug identification
 * Travis CI
  * Führt automatisch alle definierten Tests durch, z.B. nosetests
  * Testet bei jedem push und/oder PR. PR bedeutet, dass merge zu Abzweigungsbranch getestet wird
@@ -40,6 +37,10 @@ Integration Tools
  * Approving mechanism for PR
  * Review team can be specified
  * Required ninja stars can be specified
+* Codcov
+ * similar to Coveralls
+* Quantifiedcode
+* Codereview
 
 
 

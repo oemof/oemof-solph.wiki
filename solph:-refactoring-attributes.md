@@ -11,7 +11,6 @@ Everything up-to-date in new core
 **HEATBUS (solph)**
 
 re_temperature: speaking name?
-
 temperature: speaking name?
 
 **COMPONENT (solph)**

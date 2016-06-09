@@ -22,4 +22,5 @@
 * options.Investment
 * options.Discrete
 * plumbing
-* 
+* plumbing.ExpansionModel
+* plumbing.OperationalModel

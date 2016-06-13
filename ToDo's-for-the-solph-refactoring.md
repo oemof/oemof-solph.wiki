@@ -1,3 +1,18 @@
+### Testing
+* Write tests
+* Check/adapt examples
+* Write new short examples to test solph
+
+### Review
+* Correct typos and syntax errors in the documentation
+* Check if everything is clear in the documentation
+
+### Documentation
+The structure of the documentation changed.
+* Check if everything is still at the right place
+* solph needs a "What is solph" or Introduction page.
+* What is still missing besides the API-doc and the introduction (Think from a view of a new newbie)
+
 ### Docstrings
 * blocks [simn/uvchik]
 * blocks.Storage [simn]

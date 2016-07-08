@@ -1,9 +1,18 @@
 ### Getting started
-* Documentation
+* **Documentation**
+  - Where to find the documentation as this part is the README file at github.
+  - Link to the blog to get actual information.
 * Installing oemof
-* Developing oemof
-* Further packages within oemof
+ - Short Installation guide for people who a familiar with python and pip (pip, conda)
+ - Optional requirements
+* ~~Developing oemof~~ (-> moved to developer section)
+* ~~Further packages within oemof~~:  Structure of the oemof cosmos
+ - How to use the oemof cosmos (what is required, what is optional)
+ - Just one sentences for every (sub-) package of oemof (solph, network, feedinlib (external), demandlib (external))
 * Examples
+ - How to download the official examples (if one uses pip install without clone there are no examples!)
+ - Link to further examples/apps
+ - Overview. Examples should have an oemof requirement (oemof>0.1, oemof<0.0.8 etc.)
 * License
 
 ### Overview

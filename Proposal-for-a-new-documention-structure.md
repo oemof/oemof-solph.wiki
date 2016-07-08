@@ -15,13 +15,10 @@
  - Overview. Examples should have an oemof requirement (oemof>0.1, oemof<0.0.8 etc.)
 * License
 
-### Overview
-*     The idea of an open framework
-*     Documentation
-*     oemof base classes
-*     The feedinlib package
-*     The demandlib package
-*     The solph package
+### Overview OR About oemof
+ - The idea of an open framework (not too long)
+ - oemof's philosophie
+ - some general stuff
 
 ### Installation and setup
 *     Introduction
@@ -29,10 +26,20 @@
 *     Windows
 *     Mac OS
 
-### Developer Notes
+### Using oemof
+*     ~~Documentation~~ (moved to developing oemof)
+*     Oemof is a framework so you have to decide what you want to do and which packages you want to use and combine
+*     oemof-network (short paragraph + link to section "oemof-network")
+*     oemof-solph (short paragraph + link to section "oemof-solph")
+*     oemof-outputlib (short paragraph + link to section "oemof-outputlib")
+*     feedinlib (short paragraph + link to feedinlib documentation)
+*     demandlib (short paragraph + link to demandlib documentation)
+
+### Developing oemof
 *     Install the developer version
-*     Documentation
+*     Documentation (see also the old overview section)
 *     Collaboration with pull requests
+*     Test your code and write tests
 *     Style guidelines
 *     Naming Conventions
 *     Using git
@@ -45,9 +52,27 @@
 *     ....
 
 ### oemof-network
+* What is the oemof-network (overview)
+* Create an energy-system using the oemof-network
+* Mathematical background
+
 ### oemof-solph
-*     Structure of solph
-*     Postprocessing of results
+*     Structure of solph (overview)
+*     How to use solph
+ - link to "Create an energy-system using the oemof-network"
+ - But: extensions of the basic classes and new classes (storage)
+* Optional functions
+ - Investment
+ - Discrete
+* Mathematical background
+ - basic stuff and how to find the right equation in the docstrings
+*     Solph examples
+*     Mathematical background
+
+### oemof-outputlib
+*   Idea of an general results-API for different packages
+*   Postprocessing of results
+
 ### API
 * All the docstrings....
 

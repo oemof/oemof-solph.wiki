@@ -27,6 +27,7 @@
 *     Mac OS
 
 ### Using oemof
+*     Installing the developer version
 *     ~~Documentation~~ (moved to developing oemof)
 *     Oemof is a framework so you have to decide what you want to do and which packages you want to use and combine
 *     oemof-network (short paragraph + link to section "oemof-network")

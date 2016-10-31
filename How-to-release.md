@@ -15,6 +15,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Change the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py).
 * If everything seems to work, merge the release branch into the master branch **and** the dev branch.
 * Remove the obsolete release branch.
+* Change links on README file to relative links (and back on dev-branch after release).
 * Set a [release on github](../releases). Select the **master** branch (default: dev)! A label is set automatically.
 * Use `git fetch` to see the label in your local master branch.
 * Register the version at pypi. Using the command `python setup.py register sdist upload`. Make sure you checked out the master branch. _(you will need a pypi account which is affiliated with the oemof group)_

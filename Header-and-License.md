@@ -25,7 +25,7 @@ A description of the module (short but could be more than one line).
 This the module header as described in numpydoc and we decided to use
 numpydoc for docstrings.
 
-`__copyright__ = "Copyright oemof developer group"`
+`__copyright__ = "Copyright oemof developer group"`  [add linebreak]
 `__license__ = "GPLv3"`
 */
 

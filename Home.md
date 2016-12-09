@@ -6,7 +6,7 @@ Welcome to the oemof wiki!
 [[Rules for decision making]]  
 [[How to release]]  
 [[How to quote oemof]]  
-[[Header and License]]
+[[Header and License]]  
 **Misc**  
 [[Documentation-at-pythonhosted]]  
 [[Cleanup-demandlib organization]]    

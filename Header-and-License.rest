@@ -1,5 +1,6 @@
 Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](https://github.com/oemof/oemof/issues/218).
 
+```python
 **Python files:**  
 
 #!/usr/bin/env python3
@@ -16,9 +17,10 @@ numpydoc for docstrings."""
 import
 
 code
-
+```
 
 **SQL and other:  **
+```sql
 
 /*
 one line to give the program's name and a brief idea of what it does
@@ -31,3 +33,4 @@ numpydoc for docstrings.
 `__license__ = "GPLv3"`
 */
 
+```

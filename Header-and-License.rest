@@ -11,11 +11,10 @@ Every module should have a docstring at the very top of the file.  The
 module's docstring may extend over multiple lines.  If your docstring does
 extend over multiple lines, the closing three quotation marks must be on
 a line by itself, preferably preceded by a blank line.
-
 """
 
-`__copyright__ = "Copyright oemof developer group"`
-`__license__ = "GPLv3"`
+__copyright__ = "Copyright oemof developer group"
+__license__ = "GPLv3"
 
 import some_package
 
@@ -27,14 +26,13 @@ my code....
 ```sql
 
 /*
-one line to give the program's name and a brief idea of what it does
-
 A description of the module (short but could be more than one line).
-This the module header as described in numpydoc and we decided to use
-numpydoc for docstrings.
+Modules names should have short, all-lowercase names. 
+The module name may have underscores if this improves readability.
 
-`__copyright__ = "Copyright oemof developer group"`  [add linebreak]
-`__license__ = "GPLv3"`
+__copyright__ = "Copyright oemof developer group"
+__license__ = "GPLv3"
 */
 
+my code....
 ```

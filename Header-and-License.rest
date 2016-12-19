@@ -3,7 +3,6 @@ Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](http
 **Python files:**  
 
 ```python
-#!/usr/bin/env python3
 """This is the docstring for the example.py module.  Modules names should
 have short, all-lowercase names.  The module name may have underscores if
 this improves readability.
@@ -15,6 +14,7 @@ a line by itself, preferably preceded by a blank line.
 
 __copyright__ = "Copyright oemof developer group"
 __license__ = "GPLv3"
+__author__ = "author1, author2"
 
 import some_package
 
@@ -32,6 +32,7 @@ The module name may have underscores if this improves readability.
 
 __copyright__ = "Copyright oemof developer group"
 __license__ = "GPLv3"
+__author__ = "author1, author2"
 */
 
 my code....

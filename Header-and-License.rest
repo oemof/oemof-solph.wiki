@@ -3,7 +3,7 @@ Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](http
 **Python files:**  
 
 ```python
-"""This is the docstring for the example.py module.  Modules names should
+""" This is the docstring for the example.py module.  Modules names should
 have short, all-lowercase names.  The module name may have underscores if
 this improves readability.
 Every module should have a docstring at the very top of the file.  The

@@ -1,7 +1,10 @@
 Here are some quick ideas to start with (any further suggestions are welcome):
 
-    Bus balances: check if zero for all timesteps (regarding a small deviation "epsilon")
-    Transformers
+### Bus balances
+
+* check if zero for all timesteps (regarding a small deviation "epsilon")
+    
+### Transformers
         Check if outputs divided through their efficiency equal their input for all timesteps
         Check if full load hours are between 0 and 8760
     Storages

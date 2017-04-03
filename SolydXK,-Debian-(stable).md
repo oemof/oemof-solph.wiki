@@ -1,4 +1,4 @@
-### SolydXK, Debian (stable)
+### SolydXK, Debian (stable) - 2017
 
 On a freshly installed system I had to install the following packages.
 

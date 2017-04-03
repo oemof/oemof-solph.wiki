@@ -16,7 +16,7 @@ You activate your virtualenv by using the following command:
 
 ```source your_env_name/bin/activate```
 
-You can change the matplotlibrc using nano:
+You can change the matplotlibrc using nano (python version may be different):
 
 ```nano your_env_name/lib/python3.4/site-packages/matplotlib/mpl-data/matplotlibrc```
 

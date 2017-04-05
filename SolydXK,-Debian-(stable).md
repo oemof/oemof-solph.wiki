@@ -1,4 +1,9 @@
-### SolydXK, Debian (stable) - 2017
+## SolydXK, Debian (stable) - 2017
+
+[Basic Installation](#basic-installation)  
+[networkx to plot graphs](#networkx-to-plot-graphs)  
+
+### Basic Installation
 
 On a freshly installed system I had to install the following packages.
 
@@ -23,3 +28,12 @@ You can change the matplotlibrc using nano (python version may be different):
 Now the examples should work.
 
 ```oemof_examples simple_dispatch```
+
+### networkx to plot graphs
+
+```sudo apt-get install graphviz graphviz-dev pkg-config```
+
+```pip install pygraphviz --install-option="--include-path=/usr/include/graphviz" --install-option="--library-path=/usr/lib/graphviz/"```
+
+```pip install networkx```
+

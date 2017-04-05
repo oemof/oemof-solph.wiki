@@ -31,7 +31,11 @@ Now the examples should work.
 
 ### Install networkx/pygraphviz to plot graphs
 
+Use your package manager to install the following packages.
+
 ```sudo apt-get install graphviz graphviz-dev pkg-config```
+
+Use pip with special options to install networkx and pygraphviz.
 
 ```pip install pygraphviz --install-option="--include-path=/usr/include/graphviz" --install-option="--library-path=/usr/lib/graphviz/"```
 

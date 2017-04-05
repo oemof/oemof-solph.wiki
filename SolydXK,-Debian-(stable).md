@@ -1,7 +1,7 @@
 ## SolydXK, Debian (stable) - 2017
 
 [Basic Installation](#basic-installation)  
-[networkx to plot graphs](#networkx-to-plot-graphs)  
+[Install networkx/pygraphviz to plot graphs](#install-networkxpygraphviz-to-plot-graphs)  
 
 ### Basic Installation
 
@@ -29,7 +29,7 @@ Now the examples should work.
 
 ```oemof_examples simple_dispatch```
 
-### networkx to plot graphs
+### Install networkx/pygraphviz to plot graphs
 
 ```sudo apt-get install graphviz graphviz-dev pkg-config```
 

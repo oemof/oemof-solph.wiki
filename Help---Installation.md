@@ -1,3 +1,3 @@
 Experiences with oemof installation:
 
-[[SolydXK / Debian (stable)]]
+[[SolydXK, Debian (stable)]]

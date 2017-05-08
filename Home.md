@@ -14,5 +14,4 @@ Welcome to the oemof wiki!
 **Documentation of Meetings**  
 [[Minutes of Refactoring Meeting Apr 2016]]  
 [[Developer Meeting May 2016]]
-
 [[Developer Meeting May 2017]]

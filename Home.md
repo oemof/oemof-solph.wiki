@@ -1,7 +1,6 @@
 Welcome to the oemof wiki!
 
-[[Home]]  
-[[Availability of developers]]  
+[[Home]]   
 **Guides**  
 [[Rules for decision making]]  
 [[How to release]]  

@@ -14,10 +14,4 @@ Welcome to the oemof wiki!
 **Documentation of Meetings**  
 [[Minutes of Refactoring Meeting Apr 2016]]  
 [[Issues for the 4th oemof developer days]]
-
- * [[Organisation-notes]]
- * [[Core-refactoring]]
- * [[Testing]]
- * [[Solph-notes]]
- * [[Solph-revision---clean-up]]
- * [[Release Roadmap]]
+[[Developer Meeting May 2017]]

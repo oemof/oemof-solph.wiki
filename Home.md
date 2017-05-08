@@ -6,9 +6,9 @@ Welcome to the oemof wiki!
 [[How to release]]  
 [[How to quote oemof]]  
 [[Header and License]]  
+
 **Misc**  
-[[Documentation-at-pythonhosted]]  
-[[Cleanup-demandlib organization]]    
+[[Documentation-at-pythonhosted]]    
 
 **Documentation of Meetings**  
 [[Minutes of Refactoring Meeting Apr 2016]]  

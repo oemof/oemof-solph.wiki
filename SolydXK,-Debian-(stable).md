@@ -1,6 +1,8 @@
 ## SolydXK, Debian (stable) - 2017
 
-[Basic Installation](#basic-installation)  
+[Basic Installation](#basic-installation) 
+[Install Gurobi solver](#gurobi-solver)
+[Matplotlib](#matplotlib)
 [Install networkx/pygraphviz to plot graphs](#install-networkxpygraphviz-to-plot-graphs)  
 
 ### Basic Installation
@@ -8,6 +10,12 @@
 On a freshly installed system I had to install the following packages.
 
 ```sudo apt-get install python-virtualenv python3-dev pkg-config libfreetype6-dev glpk-utils coinor-cbc python3-tk```
+
+### Gurobi solver
+
+dsfad
+
+### Matplotlib
 
 After I followed the installation instructions for oemof ['Using Virtualenv'](http://oemof.readthedocs.io/en/stable/installation_and_setup.html#using-virtualenv-community-driven), I had to modify the matplotlibrc. Just change the backend-line:
 

@@ -1,9 +1,9 @@
 ## SolydXK, Debian (stable) - 2017
 
-[Basic Installation](#basic-installation) 
-[Install Gurobi solver](#gurobi-solver)
-[Matplotlib](#matplotlib)
-[Install networkx/pygraphviz to plot graphs](#install-networkxpygraphviz-to-plot-graphs)  
+ * [Basic Installation](#basic-installation) 
+ * [Install gurobi solver](#install-gurobi-solver)
+ * [Install matplotlib](#install-matplotlib)
+ * [Install networkx/pygraphviz to plot graphs](#install-networkxpygraphviz-to-plot-graphs)  
 
 ### Basic Installation
 
@@ -11,11 +11,25 @@ On a freshly installed system I had to install the following packages.
 
 ```sudo apt-get install python-virtualenv python3-dev pkg-config libfreetype6-dev glpk-utils coinor-cbc python3-tk```
 
-### Gurobi solver
+### Install gurobi solver
 
-dsfad
+The example code below needs to be adapted to your version and your paths.
 
-### Matplotlib
+ * Download actual solver from: http://www.gurobi.com
+ * Copy to installation directory: `sudo cp ~/downloads/gurobi7.5.1_linux64.tar.gz /opt/`
+ * Unpack the solver: `sudo tar xvfz gurobi7.5.1_linux64.tar.gz`
+ * Get your licence and install it using `/opt/gurobi751/linux64/bin/grbgetkey [yourcode]`
+ * Add the follwoing to the `.xsessionrc` in your home directory:
+
+```
+export GUROBI_HOME="/opt/gurobi751/linux64"
+export PATH="${PATH}:${GUROBI_HOME}/bin"
+export LD_LIBRARY_PATH="${GUROBI_HOME}/lib"
+export GRB_LICENSE_FILE="/path/to/gurobi.lic"
+```
+
+
+### Install matplotlib
 
 After I followed the installation instructions for oemof ['Using Virtualenv'](http://oemof.readthedocs.io/en/stable/installation_and_setup.html#using-virtualenv-community-driven), I had to modify the matplotlibrc. Just change the backend-line:
 

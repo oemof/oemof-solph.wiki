@@ -17,6 +17,7 @@ The example code below needs to be adapted to your version and your paths.
 
  * Download actual solver from: http://www.gurobi.com
  * Copy to installation directory: `sudo cp ~/downloads/gurobi7.5.1_linux64.tar.gz /opt/`
+ * Change to the installation directory `cd /opt`
  * Unpack the solver: `sudo tar xvfz gurobi7.5.1_linux64.tar.gz`
  * Get your licence and install it using `/opt/gurobi751/linux64/bin/grbgetkey [yourcode]`
  * Add the follwoing to the `.xsessionrc` in your home directory:

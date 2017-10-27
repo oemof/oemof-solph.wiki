@@ -29,6 +29,8 @@ export LD_LIBRARY_PATH="${GUROBI_HOME}/lib"
 export GRB_LICENSE_FILE="/path/to/gurobi.lic"
 ```
 
+* Got to `cd /opt/gurobi751/linux64/` and execute `sudo python setup.py install`
+
 
 ### Install matplotlib
 

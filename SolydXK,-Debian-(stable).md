@@ -1,6 +1,6 @@
 ## SolydXK, Debian (stable) - 2017
 
-[<- back to change the OS](Help:-Installation)
+[back to change the OS](Help:-Installation)
 
  * [Basic Installation](#basic-installation) 
  * [Install gurobi solver](#install-gurobi-solver)

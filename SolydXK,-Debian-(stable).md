@@ -11,7 +11,7 @@
 
 On a freshly installed system I had to install the following packages.
 
-```sudo apt-get install python-virtualenv python3-dev pkg-config libfreetype6-dev glpk-utils coinor-cbc python3-tk```
+```sudo apt install python-virtualenv python3-dev pkg-config libfreetype6-dev glpk-utils coinor-cbc python3-tk```
 
 ### Install gurobi solver
 
@@ -63,7 +63,7 @@ Now the examples should work.
 
 Use your package manager to install the following packages.
 
-```sudo apt-get install graphviz graphviz-dev pkg-config```
+```sudo apt install graphviz graphviz-dev pkg-config```
 
 Use pip with special options to install networkx and pygraphviz.
 

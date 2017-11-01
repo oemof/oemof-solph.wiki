@@ -35,6 +35,7 @@ export GRB_LICENSE_FILE="/path/to/gurobi.lic"
 
 ### Install matplotlib
 
+The following was not necessary in every installation process. I could not find out why.
 After I followed the installation instructions for oemof ['Using Virtualenv'](http://oemof.readthedocs.io/en/stable/installation_and_setup.html#using-virtualenv-community-driven), I had to modify the matplotlibrc. Just change the backend-line:
 
 ```backend : agg```

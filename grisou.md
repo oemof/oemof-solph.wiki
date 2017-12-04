@@ -2,6 +2,8 @@
 
 11: SB
 
+13: EK
+
 44: UK (vegetarisch),
 
 60: CM (vegetarisch),

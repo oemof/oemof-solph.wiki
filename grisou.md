@@ -9,3 +9,5 @@
 60: CM (vegetarisch),
 
 73: SB,
+
+12: CK

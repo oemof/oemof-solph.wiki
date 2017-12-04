@@ -1,15 +1,17 @@
 10: UK (klein),
 
-11: SB
+11: SB, SH
 
-13: EK
+T3: EK
 
 44: UK (vegetarisch),
 
 60: CM (vegetarisch),
 
-73: SB,
+73: SB, TW, SH, ST
 
-12: CK, BS, PK
+T2: CK, BS, PK
 
 5 + T2: JL
+
+75: BM, SHi

@@ -2,10 +2,7 @@
 **Guides**  
 [[Rules for decision making]]  
 [[How to release]]  
-[[How to quote oemof]]  
+
 **Misc**  
 [[Documentation-at-pythonhosted]]   
-**Documentation of Meetings**  
-[[Minutes of Refactoring Meeting Apr 2016]]  
-[[Developer Meeting May 2016]]  
-**Next Meetings**
+

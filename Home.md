@@ -1,13 +1,13 @@
 Welcome to the oemof wiki!
 
 [[Home]]   
-**Guides**  
+
+### Guides
 [[Rules for decision making]]  
 [[How to release]]  
-[[How to cite oemof]]  
 [[Header and License]]  
 
-**Misc**  
+### Misc
 [[Documentation-at-pythonhosted]]    
 
 ### Documentation of Meetings

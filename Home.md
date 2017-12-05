@@ -4,7 +4,7 @@ Welcome to the oemof wiki!
 **Guides**  
 [[Rules for decision making]]  
 [[How to release]]  
-[[How to quote oemof]]  
+[[How to cite oemof]]  
 [[Header and License]]  
 
 **Misc**  

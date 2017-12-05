@@ -11,6 +11,8 @@ Welcome to the oemof wiki!
 [[Documentation-at-pythonhosted]]    
 
 **Documentation of Meetings**  
+
 [[Minutes of Refactoring Meeting Apr 2016]]  
 [[Developer Meeting May 2016]] 
 [[Developer Meeting May 2017]]
+[[Developer Meeting December 2017]]

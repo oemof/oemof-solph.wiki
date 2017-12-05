@@ -1,7 +1,5 @@
 ## SolydXK, Debian (stable) - 2017
 
-**<-** [[Help:-Installation]]
-
  * [Basic Installation](#basic-installation) 
  * [Install gurobi solver](#install-gurobi-solver)
  * [Install matplotlib](#install-matplotlib)

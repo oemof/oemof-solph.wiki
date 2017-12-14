@@ -60,6 +60,10 @@ parallel work of two groups:
 11:00 – 12:00 
 -more and less experienced developers determine which barriers exist in the developing process and how they can be overcome 
 -how can new developers be integrated more successfully; how can the bulk work of the project be transferred to the "newcomers"
+idea: a new Github team could be created in which new developers have the chance to work on "easy problems"; 
+thereby new developers could overcome the barrier of being overwelmed by problems to complicated for their skill level; 
+alternatively one could introduce a tag that would correspond to the team as it is proposed by Github lately 
+
 
 12:30 – 14:00 
 -further work on the release

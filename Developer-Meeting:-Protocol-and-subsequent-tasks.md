@@ -29,7 +29,7 @@ Welcome and indroduction of attendees
 3. meeting of the more experienced developer
 
 
-16:00- 17:00 
+16:00 - 17:00 
 -each group presents the results of their work 
 
 17:00 – 18:30 

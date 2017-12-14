@@ -70,25 +70,25 @@ parallel work of two groups:
 ### Work packages and responsibility 
 | Work package/ task | Responsible Person |
 | ------------- | ------------- |
-| Project Website |  Berit (Lilly) 
-# Forum
-Readme / get started | PK
-Please text| 
-Website updates| Jann
-Transmit wishlist in wiki |Jann
-Doku- improvement| PK 
-# Developer Rules| 
-upload rules visibly|Birgit
-complement paper | Cord
-complement philosophy / vision | Jann
-develop vision, document it + prepare it for  new meeting|
-News-Maintenance| Caro + Cord
-PR for v 0.2|Editha
-develop PR strategy for next meeting| Editha
-proposal for decision process| Caro (Berit)
-proposal for review process (Pull R.)| 
-add indice explanation to documentation | Sarah
-defince extend of oemof functionalities| 
+| Project Website |  Berit (Lilly)| 
+|# Forum||
+|Readme / get started | PK|
+|Please text| |
+|Website updates| Jann|
+|Transmit wishlist in wiki |Jann|
+|Doku- improvement| PK| 
+|# Developer Rules| |
+|upload rules visibly|Birgit|
+|complement paper | Cord|
+|complement philosophy / vision | Jann|
+|develop vision, document it + prepare it for  new meeting||
+|News-Maintenance| Caro + Cord|
+|PR for v 0.2|Editha|
+|develop PR strategy for next meeting| Editha|
+|proposal for decision process| Caro (Berit)|
+|proposal for review process (Pull R.)| |
+|add indice explanation to documentation | Sarah|
+|defince extend of oemof functionalities| |
 
 
 

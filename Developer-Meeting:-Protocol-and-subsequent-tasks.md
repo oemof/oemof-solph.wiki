@@ -71,13 +71,13 @@ parallel work of two groups:
 | Work package/ task | Responsible Person |
 | ------------- | ------------- |
 | Project Website |  Berit (Lilly)| 
-|# Forum||
+|## Forum||
 |Readme / get started | PK|
 |Please text| |
 |Website updates| Jann|
 |Transmit wishlist in wiki |Jann|
 |Doku- improvement| PK| 
-|# Developer Rules| |
+|## Developer Rules| |
 |upload rules visibly|Birgit|
 |complement paper | Cord|
 |complement philosophy / vision | Jann|

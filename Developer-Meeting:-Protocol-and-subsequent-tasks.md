@@ -70,26 +70,43 @@ parallel work of two groups:
 ### Work packages and responsibility 
 | Work package/ task | Responsible Person |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-Forum:
-Readme / get started 
-Please text
-Website
-Wunschliste ins Wiki 
-Doku- Verbesserung
-Developer Rules:
-Prominent platzieren 
-Paper ergänzen 
-Philosophie / Vision ergänzen 
-Vision entwickeln und dokumentieren + für ein Treffen vorbereiten
-News-Maintenance
-PR für v 0.2
-PR- Strategie entwickeln – für nächstes Treffen
-Vorschlag für Entscheidungsprozess 
-Vorschlag für Review Prozess (Pull R.) 
-Index beschreibung in Doku ergänzen 
-Oemof Funktionsumfang definieren 
+| Forum:
+Readme / get started |
+Please text|
+Website|
+Wunschliste ins Wiki |
+Doku- Verbesserung|
+Developer Rules:|
+Prominent platzieren| 
+Paper ergänzen |
+Philosophie / Vision ergänzen |
+Vision entwickeln und dokumentieren + für ein Treffen vorbereiten |
+News-Maintenance|
+PR für v 0.2|
+PR- Strategie entwickeln – für nächstes Treffen|
+Vorschlag für Entscheidungsprozess |
+Vorschlag für Review Prozess (Pull R.)| 
+Index beschreibung in Doku ergänzen |
+Oemof Funktionsumfang definieren |
+
+Berit (Lilly) 
+
+PK 
+
+Jann
+Jann
+PK 
+
+Birgit
+Cord
+Jann
+Sarah
+Caro + Cord 
+Editha
+Editha
+Caro (Berit)
+freestyle 
+Sarah
 
 
 

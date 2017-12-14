@@ -70,43 +70,29 @@ parallel work of two groups:
 ### Work packages and responsibility 
 | Work package/ task | Responsible Person |
 | ------------- | ------------- |
-| Forum:
-Readme / get started |
-Please text|
-Website|
-Wunschliste ins Wiki |
-Doku- Verbesserung|
-Developer Rules:|
-Prominent platzieren| 
-Paper ergänzen |
-Philosophie / Vision ergänzen |
-Vision entwickeln und dokumentieren + für ein Treffen vorbereiten |
-News-Maintenance|
-PR für v 0.2|
-PR- Strategie entwickeln – für nächstes Treffen|
-Vorschlag für Entscheidungsprozess |
-Vorschlag für Review Prozess (Pull R.)| 
-Index beschreibung in Doku ergänzen |
-Oemof Funktionsumfang definieren |
+| Project Website |  Berit (Lilly) 
+# Forum
+Readme / get started | PK
+Please text| 
+Website updates| Jann
+Transmit wishlist in wiki |Jann
+Doku- improvement| PK 
+# Developer Rules| 
+upload rules visibly|Birgit
+complement paper | Cord
+complement philosophy / vision | Jann
+develop vision, document it + prepare it for  new meeting|
+News-Maintenance| Caro + Cord
+PR for v 0.2|Editha
+develop PR strategy for next meeting| Editha
+proposal for decision process| Caro (Berit)
+proposal for review process (Pull R.)| 
+add indice explanation to documentation | Sarah
+defince extend of oemof functionalities| 
 
-Berit (Lilly) 
 
-PK 
 
-Jann
-Jann
-PK 
 
-Birgit
-Cord
-Jann
-Sarah
-Caro + Cord 
-Editha
-Editha
-Caro (Berit)
-freestyle 
-Sarah
 
 
 

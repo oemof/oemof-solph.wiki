@@ -19,22 +19,29 @@
 + As this structure is generalisable this layer is intended to be the base for existing and
 + future model approaches. Beispiel(?)
 
-  2. The namespace layer contains these associated libraries that are based on the core
-  APIs and inherit from core-objects. These could be libraries for
-- cost or power-flow optimization or other purposes.
+  2. The namespace layer contains these associated libraries that 
+- are based on the core
++ share the same basic system formulations. Therefore they depend on the basic
++  API and inherit from core-objects.
++ This makes it easier to use similar system formulations for different models.
+- These could be libraries
++ This includes libraries 
+- for cost or power-flow optimization or other purposes.
 + for all kind of models as cost, power-flow or any kind of optimisation approaches.
 + By now only one library is based on the core layer is implemented but the structure is 
 + capable to add further concepts such as rule based optimisation...
 + (da würde ich noch gucken, wie alternative Ansätze prägnant heißen)
 
-  3. The oemof layer contains libraries associated with oemof. It is not based on
-  a cross-level API. However, it is developed within the framework and conse-
-  quently follows common development rules (Section 3.3)
+  3. The oemof layer contains libraries 
+- associated with oemof. It is not based on a cross-level API. 
++ from the field of energy system modelling that are associated with oemof
++ in organisational way without sharing the basic API. Therefore these libraries are technically 
++ independent and can be used, reviewed and developed by third part modellers and experts as well.
+  However, it is developed within the framework and consequently follows common development rules (Section 3.3)
 - . These libraries can either be used independently or combined with all other libraries.
 + , which makes it easy to combine them within an application.
 + As most modellers are not primarily programmers, sharing the same developing, structure and
-+ documentation helps to learn the ropes of useful libraries. Due to their concluded API these
-+ libraries can be used, reviewed and developed by third part modellers and experts as well.
++ documentation rules helps to learn the ropes of useful libraries. 
 + Examples. Windpowerlib - feed-in time series of wind energy turbines from metrological data.
 
 - 4. Finally, the outermost linked packages layer includes open source projects
@@ -45,7 +52,9 @@
 + 4. As Pfenning et. al [...] mentioned that open source does not necessarily leads
 + to cooperation the fourth layer contains libraries that could be part of the layers below but
 + already exist as a community project and have been proofed to be integrable in oemof models due
-+ to quality and longevity. Therefore the focus lies on the provision of adapters and the 
++ to their general structure. Therefore the focus lies on the provision of adapters and the 
 + contribution to these projects.
++ These libraries are written in python but do not necessarily share they same rules. However, 
++ associated should meet general standards in quality, code developing, longevity and community structure.
 + Example pvlib: Adapters in feedinlib / examples, contribution to implement the needs of energy system modellers.
 ```

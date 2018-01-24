@@ -1,3 +1,42 @@
+Discussion result from #442 - not yet decided!
+
+Implements the [REUSE initiative](https://reuse.software/#intro) from FSFE and adapts the examples of [REUSE Practices](https://reuse.software/practices/2.0/)
+
+**Python files:**  
+
+```python
+# -*- coding: utf-8 -*-
+
+"""
+Some module text...
+
+This file is part of project oemof. It's copyrighted by the contributors
+recorded in the version control history of the file, available from its original
+location https://github.com/oemof/oemof/file.py
+
+SPDX-License-Identifier: GPL-3.0-or-later
+"""
+```
+
+**SQL and other:**
+
+```sql
+
+/*
+Some module text...
+
+* This file is part of project oemof. It's copyrighted by the contributors
+* recorded in the version control history of the file, available from
+* its original location https://github.com/oemof/oemof/file.py
+* 
+* SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+my code....
+```
+
+---
+
 Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](https://github.com/oemof/oemof/issues/218).
 
 **Python files:**  

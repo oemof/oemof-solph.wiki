@@ -69,7 +69,7 @@ Use pip with special options to install networkx and pygraphviz.
 
 ```pip install networkx```
 
-### Install networkx/pygraphviz under windows
+### Install pygraphviz under windows
 
 download the whl-file from https://www.lfd.uci.edu/~gohlke/pythonlibs/#pygraphviz and install this with pip install "name_of_whl_file.whl"
 

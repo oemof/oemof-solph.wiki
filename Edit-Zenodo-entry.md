@@ -6,5 +6,5 @@ Field | Desired value
 ------|--------------
 Author| oemof developer group
 Title | oemof - open energy modelling framework (\<version\>)
-Description | Oemof stands for “Open Energy System Modelling Framework” and provides a free, open source and clearly documented toolbox to analyse energy supply systems. It is developed in Python and designed as a framework with a modular structure containing several packages which communicate through well defined interfaces. For more information see the [oemof documentation](http://oemof.readthedocs.io)
+Description | Oemof stands for “Open Energy System Modelling Framework” and provides a free, open source and clearly documented toolbox to analyse energy supply systems. It is developed in Python and designed as a framework with a modular structure containing several packages which communicate through well defined interfaces. For more information see the [oemof documentation](http://oemof.readthedocs.io).
 License | GPL v3 (+)

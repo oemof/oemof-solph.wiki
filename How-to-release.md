@@ -22,7 +22,6 @@ Leave this issue open until the release is done and close it with a comment to i
 * Check links at http://pythonhosted.org/oemof/ and README at https://pypi.python.org/pypi/oemof.
 * [Start](https://readthedocs.org/projects/oemof/builds/) the building of the documentation on RTD for the new version and the stable version (could be obsolete now because github is now webhooked with rtd).
 * Add a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
-* Ask gplssm for manual edit of [zenodo entry](https://zenodo.org/record/1203601) guido (punkt) plessmann (a) rl-institut.de. Change following fields
-  **Author**: oemof developer group; **Version**: oemof - open energy modelling framework (\<version\>)
+* [[Edit-Zenodo-entry]]
 * Write a post in the [wordpress blog](https://oemof.wordpress.com/).
 * Close the release issue with informations for the community and relax (e.g. [issue #29](../issues/29), [issue #108](../issues/108)).

@@ -21,8 +21,8 @@ Leave this issue open until the release is done and close it with a comment to i
 * Check links at http://pythonhosted.org/oemof/ and README at https://pypi.python.org/pypi/oemof.
 * [Start](https://readthedocs.org/projects/oemof/builds/) the building of the documentation on RTD for the new version and the stable version (could be obsolete now because github is now webhooked with rtd).
 * Merge the release branch into the dev branch.
-* Prepare the dev branch for further development: Adapt the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py) (e.g. from 0.2.1 to 0.2.2dev). Also add a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
 * Remove the obsolete release branch.
+* Prepare the dev branch for further development: Adapt the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py) (e.g. from 0.2.1 to 0.2.2dev). Also add a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
 * [[Edit-Zenodo-entry]]
 * Write a post in the [wordpress blog](https://oemof.wordpress.com/).
 * Close the release issue with informations for the community and relax (e.g. [issue #29](../issues/29), [issue #108](../issues/108)).

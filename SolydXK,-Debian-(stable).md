@@ -1,4 +1,4 @@
-## SolydXK, Debian (stable) - 2017
+## SolydXK, Debian (stable)
 
  * [Basic Installation](#basic-installation) 
  * [Install gurobi solver](#install-gurobi-solver)

@@ -1,3 +1,5 @@
+[<- Back to Installation help](https://github.com/oemof/oemof/wiki/Installation-help)
+
 ## SolydXK, Debian (stable)
 
  * [Basic Installation](#basic-installation) 

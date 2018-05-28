@@ -1,4 +1,4 @@
 * LINUX
-  - [SolydXK, Debian (stable)]
+  - [[SolydXK, Debian (stable)]]
 
 * WINDOWS

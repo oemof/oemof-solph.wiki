@@ -1,4 +1,4 @@
-[<- Back to Installation help](https://github.com/oemof/oemof/wiki/Installation-help)
+[<- Back to Installation help (other OS)](https://github.com/oemof/oemof/wiki/Installation-help)
 
 ## SolydXK, Debian (stable)
 

@@ -5,6 +5,7 @@ Welcome to the oemof wiki!
 ### Guides
 [[Rules for decision making]]  
 [[How to release]]  
+[[How to test]]
 [[Header and License]]  
 
 ### Misc

@@ -14,7 +14,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Check if the *latest* documentation looks right at [readthedocs](http://oemof.readthedocs.org). [Start](https://readthedocs.org/projects/oemof/builds/) the compile process manually or it might take a time (could be obsolete now because github is now webhooked with rtd).
 * Change the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py) (e.g. from 0.2.1dev to 0.2.1).
 * If everything seems to work, merge the release branch into the master branch.
-* Check whether Readme.rst and getting_started.rst are the same. They should only have different links.
+* Check whether Readme.rst and getting_started.rst have the contents. They should only contain different links.
 * Check the rendering of the README file. Install `pip install readme_renderer`and then check the README file using `python setup.py check -r -s`. Fix errors now because you will not be able to fix errors once the file is uploaded.
 * Set a [release on github](../releases). Select the **master** branch (default: dev)! A label is set automatically.
 * Use `git fetch` to see the label in your local master branch.

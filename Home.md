@@ -9,6 +9,7 @@ Welcome to the oemof wiki!
 * [[Header and License]]   
 
 ### Misc
-* [[Documentation-at-pythonhosted]]  
+* [[Documentation-at-pythonhosted]]
+* [[Frequently occurring errors]]
 
 

@@ -18,7 +18,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Check the rendering of the README file. Install `pip install readme_renderer`and then check the README file using `python setup.py check -r -s`. Fix errors now because you will not be able to fix errors once the file is uploaded.
 * Set a [release on github](../releases). Select the **master** branch (default: dev)! A label is set automatically.
 * Use `git fetch` to see the label in your local master branch.
-* Register the version at pypi. There is a new way using twine which isdescribed here: https://github.com/wind-python/windpowerlib/wiki/How-to-release
+* Register the version at pypi. There is a new way which is described here: https://github.com/wind-python/windpowerlib/wiki/How-to-release
 Old way: Using the command `python setup.py register sdist upload`. Make sure you checked out the master branch. _(you will need a pypi account which is affiliated with the oemof group)_
 * Check links at http://pythonhosted.org/oemof/ and README at https://pypi.python.org/pypi/oemof.
 * [Start](https://readthedocs.org/projects/oemof/builds/) the building of the documentation on RTD for the new version and the stable version (could be obsolete now because github is now webhooked with rtd).

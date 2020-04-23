@@ -23,6 +23,10 @@ After creating a pull request time is running as follows:
 * Small bug fix: decision by oneself (pull request not needed)
 * Typos: fix directly in dev branch (fast forward allowed)
 
+Review and approve pull requests:
+* Two developers should approve an external pull request
+* At least one developer should approve an internal pull request
+
 ### How to release
 
 ...

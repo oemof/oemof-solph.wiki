@@ -12,9 +12,9 @@ Some module text...
 
 This file is part of project oemof. It's copyrighted by the contributors
 recorded in the version control history of the file, available from its original
-location https://github.com/oemof/oemof/file.py
+location https://github.com/oemof/oemof-solph/file.py
 
-SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-License-Identifier: MIT
 """
 ```
 
@@ -27,9 +27,9 @@ Some module text...
 
 * This file is part of project oemof. It's copyrighted by the contributors
 * recorded in the version control history of the file, available from
-* its original location https://github.com/oemof/oemof/file.py
+* its original location https://github.com/oemof/oemof-solph/file.py
 * 
-* SPDX-License-Identifier: GPL-3.0-or-later
+* SPDX-License-Identifier: MIT
 */
 
 my code....
@@ -37,7 +37,7 @@ my code....
 
 ---
 
-Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](https://github.com/oemof/oemof/issues/218).
+Decision from the [oemof developer meeting - Berlin, December 6, 2016 #218](https://github.com/oemof/oemof-solph/issues/218).
 
 **Python files:**  
 
@@ -52,7 +52,7 @@ a line by itself, preferably preceded by a blank line.
 """
 
 __copyright__ = "Copyright oemof developer group"
-__license__ = "GPLv3"
+__license__ = "MIT"
 __author__ = "author1, author2"
 
 import some_package
@@ -70,7 +70,7 @@ Modules names should have short, all-lowercase names.
 The module name may have underscores if this improves readability.
 
 __copyright__ = "Copyright oemof developer group"
-__license__ = "GPLv3"
+__license__ = "MIT"
 __author__ = "author1, author2"
 */
 

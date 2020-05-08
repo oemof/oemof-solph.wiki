@@ -19,7 +19,7 @@
 * Prüft den Programmteil hinsichtlich unterschiedlicher Interpretation übergebener Daten
 
 **Validation tests**
-* See [issue #52](https://github.com/oemof/oemof/issues/52)
+* See [issue #52](https://github.com/oemof/oemof-solph/issues/52)
 
 
 ### Integration Tools
@@ -27,7 +27,7 @@ Can be used for different purposes: project management, continuous integration, 
 * Travis CI
  * Führt automatisch alle definierten Tests durch, z.B. nosetests
  * Testet bei jedem push und/oder PR. PR bedeutet, dass merge zu Abzweigungsbranch getestet wird
- * [siehe hier](https://travis-ci.org/oemof/oemof/pull_requests)
+ * [siehe hier](https://travis-ci.org/oemof/oemof-solph/pull_requests)
 * App Veyor
  * suited for Windows dependencies?
 * Coveralls

@@ -16,7 +16,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * If everything seems to work, merge the release branch into the master branch.
 * Open a working python3 virtual environment.
 * Make sure that the release tools are up-to-date: ```pip install --upgrade setuptools wheel twine```
-* Make sure you are on the commit you want to release and create the package: ```setup.py sdist bdist_wheel```
+* Make sure you are on the commit you want to release and create the package: ```python3 setup.py sdist bdist_wheel```
 * Check the package with twine: ```twine check dist/*```
 * If errors occur fix them or postpone the release.
 * Set a [release on github](../releases). Select the **master** branch (default: dev)! A label is set automatically.

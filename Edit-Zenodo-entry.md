@@ -6,6 +6,5 @@ Field | Desired value
 ------|--------------
 Author| oemof developer group
 Title | oemof.solph - open energy modelling framework (\<version\>)
-Description | oemof.solph is a model generator for energy system modelling and optimisation. It helps to generate LP and MILP formulations of energy systems.
-The oemof.solph package is part of the [Open energy modelling framework (oemof)](http://oemof.readthedocs.io). This an organisational framework to bundle tools for energy (system) modelling.
+Description | oemof.solph is a model generator for energy system modelling and optimisation. It helps to generate LP and MILP formulations of energy systems. The oemof.solph package is part of the [Open energy modelling framework (oemof)](http://oemof.readthedocs.io). This an organisational framework to bundle tools for energy (system) modelling.
 License | MIT

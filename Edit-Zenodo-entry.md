@@ -6,5 +6,6 @@ Field | Desired value
 ------|--------------
 Author| oemof developer group
 Title | oemof.solph - open energy modelling framework (\<version\>)
-Description | Oemof stands for “Open Energy System Modelling Framework” and provides a free, open source and clearly documented toolbox to analyse energy supply systems. It is developed in Python and designed as a framework with a modular structure containing several packages which communicate through well defined interfaces. For more information see the [oemof documentation](http://oemof.readthedocs.io).
-License | GPL v3 (+)
+Description | oemof.solph is a model generator for energy system modelling and optimisation. It helps to generate LP and MILP formulations of energy systems.
+The oemof.solph package is part of the [Open energy modelling framework (oemof)](http://oemof.readthedocs.io). This an organisational framework to bundle tools for energy (system) modelling.
+License | MIT

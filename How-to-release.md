@@ -1,5 +1,5 @@
 ### Preparation
-* Start a reminder issue a few days before the release (e.g. [issue #29](../issues/29))
+* Start a reminder issue some time before the release (e.g. [issue #29](../issues/29))
 Leave this issue open until the release is done and close it with a comment to inform the other developers.
 * Test the examples and start an issue for non working examples.
 * Keep an eye on open issues that are set to your release but seem to be forgotten.

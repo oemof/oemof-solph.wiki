@@ -10,7 +10,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Optional: Open a release branch to avoid conflicts with other uses while the release progress.
 * Run examples and tests check the Travis-CI results
 * If you have failing test fix them or postpone the release.
-* Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../tree/dev/doc/whatsnew).
+* Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../tree/dev/docs/whatsnew).
 * Check if the *latest* documentation looks right at [readthedocs](http://oemof.readthedocs.org).
 * Change the version number everywhere!!! [TODO] (e.g. from 0.2.1dev to 0.2.1)
 * If everything seems to work, merge the release branch into the master branch.

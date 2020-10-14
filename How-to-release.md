@@ -13,7 +13,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../tree/dev/docs/whatsnew).
 * Check if the *latest* documentation looks right at [readthedocs](http://oemof.readthedocs.org).
 * Change the version number everywhere!!! [TODO] (e.g. from 0.2.1dev to 0.2.1)
-* If everything seems to work, merge the release branch into the master branch.
+* If everything seems to work, merge the release branch into the master branch. (--no-ff)
 * Open a working python3 virtual environment.
 * Make sure that the release tools are up-to-date: ```pip install --upgrade setuptools wheel twine```
 * Make sure you are on the commit you want to release and create the package: ```python3 setup.py sdist bdist_wheel```
@@ -25,8 +25,9 @@ Leave this issue open until the release is done and close it with a comment to i
     - Run Twine to upload all of the archives under dist to TestPyPI (you need to register at TestPyPI first) ```twine upload --repository-url https://test.pypi.org/legacy/ dist/*```
     - Before uploading to PyPI you can now test the uploaded package by installing it from TestPyPI and check if everything works correctly (e.g. run an example): ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple oemof-solph```
 
+* Upload the package as release candidate (rc) to test the correct installation by changing the version number e.g. to v0.0.1rc1 (optional)
 * If everything works as expected you can now upload the package version to PyPI: ```twine upload dist/*```
-* Merge the release branch into the dev branch.
+* Merge the release branch into the dev branch. (--no-ff)
 * Remove the obsolete release branch.
 * Prepare the dev branch for further development: Adapt the version number at [VERSION](../blob/dev/VERSION) and [__init__py](../blob/dev/oemof/__init__.py) (e.g. from 0.2.1 to 0.2.2dev). Also add a link in the [whatsnew.rst file](../tree/dev/doc/whats_new.rst). Open the file locally or use the *RAW* button to see the links.
 * [[Edit-Zenodo-entry]]

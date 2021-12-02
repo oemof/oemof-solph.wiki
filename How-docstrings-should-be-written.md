@@ -4,7 +4,8 @@ Two types of docstrings:
  * constraints (blocks) - classes
 
 
-For Functions / additional contstraings
+For network classes / Functions / additional contstrains
+--------------------------------------------------------
 
 \<Header line>
 
@@ -17,3 +18,12 @@ For Functions / additional contstraings
 \<Table> (optional, does not make sense everywhere)
 
 \<Examples>
+
+
+
+For constraints (blocks) - classes
+-------------------------------
+
+\<Header line>
+
+\<Further / detailed descriptions >

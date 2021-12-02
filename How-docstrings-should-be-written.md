@@ -6,13 +6,13 @@ Two types of docstrings:
 
 For Functions / additional contstraings
 
-<Header line>
+\<Header line>
 
-<Further / detailed descriptions >
+\<Further / detailed descriptions >
 
-<Parameter>
+\<Parameter>
 
-<Formulas>
+\<Formulas>
 
 <Table> (optional, does not make sense everywhere)
 

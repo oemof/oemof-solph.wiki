@@ -14,6 +14,6 @@ For Functions / additional contstraings
 
 \<Formulas>
 
-<Table> (optional, does not make sense everywhere)
+\<Table> (optional, does not make sense everywhere)
 
-<Examples>
+\<Examples>

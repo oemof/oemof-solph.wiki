@@ -1,4 +1,4 @@
-Two types of docstrings
+Two types of docstrings:
 
- * network classes
- * blocks - classes
+ * network - classes
+ * constraints (blocks) - classes
